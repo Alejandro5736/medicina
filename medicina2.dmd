@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="medicina2" id="4E5B4024-2CD3-790C-6F4B-15CEE638E993" version="3.5">
+<createdBy>aleja</createdBy>
+<createdTime>2025-09-18 16:39:44 UTC</createdTime>
+<ownerDesignName>medicina2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>4E5B4024-2CD3-790C-6F4B-15CEE638E993</designId>
+</OSDM_Design>
